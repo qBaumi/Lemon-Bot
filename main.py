@@ -4,8 +4,7 @@ from discord.ext import commands
 from discord import Emoji
 
 from cogs.other import FeedbackButtons
-from cogs.prediction import LeaderboardDropdownView, leaderboard_message_id, PredictionDropdownViewBestofOne, \
-    getChoiceByTeamname
+from cogs.prediction import LeaderboardDropdownView, leaderboard_message_id, PredictionDropdownViewBestofOne
 from cogs.prediction import teamchoices as teamchoices
 from cogs.streamsubmissions import QueueContentDropdownView, queuecontent_message_id
 from cogs.support import DropdownView, support_message_id, getmsgids, CloseButtons, feedback_message_id
@@ -86,13 +85,12 @@ async def setup_hook():
     client.add_view(LeaderboardDropdownView(client), message_id=leaderboard_message_id)
     for match in getPredictionMsgIds():
         try:
-            teams = [getChoiceByTeamname(match[2].decode("utf-8")), getChoiceByTeamname(match[3].decode("utf-8"))]
+            teams = [match[2].decode("utf-8"), match[3].decode("utf-8")]
             client.add_view(PredictionDropdownViewBestofOne(client=client, teams=teams, matchid=match[0], bestof=int(match[4])), message_id=int(match[1].decode("utf-8")))
         except:
             print("ERROR IN TEAM NAME")
             print(match[2].decode("utf-8"))
             print(match[3].decode("utf-8"))
-
 
     #channel = await client.fetch_channel(955476670352093204)
     #msg = await channel.fetch_message(971321595803082802)

@@ -96,7 +96,10 @@ async def get_bank_data(id):
     data = sql_select(f"SELECT * FROM users WHERE id = {id}")
     users = {data[0][0] : {"pocket" : data[0][1], "safe" : data[0][2]}}
     return users
-
+def getEmoji(team: str):
+    if team == "LR":
+        return "<:LR:1379849357712425051>"
+    return ""
 """
 return JSON file
 """
