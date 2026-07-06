@@ -13,27 +13,115 @@ from config import guilds
 from discord.app_commands import Choice
 import cogs.essentialfunctions as es
 
-
-
 teamchoices = [
-    Choice(name='FNC', value="<:FNC:1162308600128086096>"),
-    Choice(name='G2', value="<:G2:1162308625763672154>"),
-    Choice(name='GX', value="<:GX:1194294088862806208>"),
-    Choice(name='KC', value="<:KC:1194294254776885429>"),
-    Choice(name='MKOI', value="<:MKOI:1413895300317446176>"),
-    Choice(name='NAVI', value="<:NAVI:1413895268700655656>"),
-    Choice(name='SK', value="<:SK:1194293686092185660>"),
-    Choice(name='TH', value="<:TH:1194294636919926794>"),
-    Choice(name='VIT', value="<:VIT:1194293912643321866>"),
+    "VER",
+    "OSC",
+    "MISA",
+    "FMS",
+    "M8",
+    "ESB",
+    "TOG",
+    "VVV",
+    "GL",
+    "SNSH",
+    "GXP",
+    "PXS",
+    "ROSS",
+    "CG",
+    "GNG",
+    "EIQ",
+    "GK",
+    "Z10",
+    "ULF",
+    "GSMC",
+    "HRTS",
+    "VITB",
+    "BIG",
+    "OTS",
+    "BAR",
+    "TP",
+    "FSK",
+    "KCB",
+    "USE",
+    "BW",
+    "ZENA",
+    "LR",
+    "FNC",
+    "G2",
+    "GX",
+    "KC",
+    "MKOI",
+    "NAVI",
+    "SK",
+    "TH",
+    "VIT",
+    "KCB",
+    "SHFT",
+    "GEN",
+    "JDG",
+    "BLG",
+    "LYON",
+    "BFX",
+    "LOUD",
+    "TSW",
+]
+
+"""
+# BIG TOG ROSS USE GK GNG FNE ULF BW BJK MISA BAR GXP HRTS VVV ESB EIQ NBS ANC CG GMB ZENA
+teamchoices = [
+
+Choice(name='FSK', value="<:rect843:881875152630059019>"),
+    Choice(name='VER', value="<:rect843:881875152630059019>"),
+    Choice(name='OSC', value="<:rect843:881875152630059019>"),
+    Choice(name='MISA', value="<:rect843:881875152630059019>"),
+    Choice(name='FMS', value="<:rect843:881875152630059019>"),
+    Choice(name='M8', value="<:rect843:881875152630059019>"),
+    Choice(name='ESB', value="<:rect843:881875152630059019>"),
+    Choice(name='TOG', value="<:rect843:881875152630059019>"),
+    Choice(name='VVV', value="<:rect843:881875152630059019>"),
+    Choice(name='GL', value="<:rect843:881875152630059019>"),
+    Choice(name='SNSH', value="<:rect843:881875152630059019>"),
+    Choice(name='GXP', value="<:rect843:881875152630059019>"),
+    Choice(name='PXS', value="<:rect843:881875152630059019>"),
+    Choice(name='ROSS', value="<:rect843:881875152630059019>"),
+    Choice(name='CG', value="<:rect843:881875152630059019>"),
+    Choice(name='GNG', value="<:rect843:881875152630059019>"),
+    Choice(name='EIQ', value="<:rect843:881875152630059019>"),
+    Choice(name='GK', value="<:rect843:881875152630059019>"),
+    Choice(name='Z10', value="<:rect843:881875152630059019>"),
+    Choice(name='ULF', value="<:rect843:881875152630059019>"),
+    Choice(name='GSMC', value="<:rect843:881875152630059019>"),
+    Choice(name='HRTS', value="<:rect843:881875152630059019>"),
+    Choice(name='VITB', value="<:rect843:881875152630059019>"),
+    Choice(name='BIG', value="<:rect843:881875152630059019>"),
+
+
     Choice(name='LR', value="<:LR:1379849357712425051>"),
-    Choice(name='KCB', value="<:KCB:1461012541554556959>"),
-    Choice(name='SHFT', value="<:SHFT:1461012612006543443>"),
+
+
 
 ]
+
+teamchoices2 = [
+    Choice(name='OTS', value="<:rect843:881875152630059019>"),
+    Choice(name='BAR', value="<:rect843:881875152630059019>"),
+    Choice(name='TP', value="<:rect843:881875152630059019>"),
+    Choice(name='KCB', value="<:rect843:881875152630059019>"),
+    Choice(name='USE', value="<:rect843:881875152630059019>"),
+    Choice(name='BW', value="<:rect843:881875152630059019>"),
+    Choice(name='ZENA', value="<:rect843:881875152630059019>"),
+]
 """
-KCB LR SHFT
-<:KCB:1461012541554556959>
-<:SHFT:1461012612006543443>
+"""
+
+    Choice(name='OTS', value="<:rect843:881875152630059019>"), 
+    Choice(name='BAR', value="<:rect843:881875152630059019>"), 
+    Choice(name='TP', value="<:rect843:881875152630059019>"), 
+    Choice(name='KCB', value="<:rect843:881875152630059019>"), 
+    Choice(name='USE', value="<:rect843:881875152630059019>"), 
+    Choice(name='BW', value="<:rect843:881875152630059019>"), 
+    Choice(name='ZENA', value="<:rect843:881875152630059019>"),
+
 
 <:FNC:1162308600128086096>
 <:GEN:1162308602250399744>
@@ -56,14 +144,14 @@ KCB LR SHFT
 <:GX:1194294088862806208>
 <:KC:1194294254776885429>
 <:RGEX:1194294393692237946>
+<:TH:1194294636919926794>
 
 <:est:1233524307112624170>
 <:fly:1233524318856675349>
 <:loud:1233524344617963591>
 <:psg:1233524358543315005>
 <:tes:1233524370429972612>
-<:NAVI:1413895268700655656>
-<:MKOI:1413895300317446176>
+
 
 <:100T:1288035748121022484>
 <:SHG:1288035797903081503>
@@ -74,50 +162,23 @@ KCB LR SHFT
 """
 """
     Choice(name='C9', value="<:C9:1162308621657440267>"),
+    Choice(name='KT', value="<:KT:1162308604787957781>"),
     Choice(name='NRG', value="<:NRG:1162308612291567686>"),
     Choice(name='TL', value="<:TL:1162308616657829958>"),
     Choice(name='EST', value="<:EST:1233524307112624170>"),
     Choice(name='LOUD', value="<:LOUD:1233524344617963591>"),
     Choice(name='JDG', value="<:JDG:1162308603504508949>"),
 
+    Choice(name='100T', value="<:100T:1288035748121022484>"),
+    Choice(name='HAN', value="<:HAN:1288035881638428682>"),
     Choice(name='MOV', value="<:MOV:1288035876525441097>"),
     Choice(name='PAIN', value="<:PAIN:1288035878014287893>"),
     Choice(name='SHG', value="<:SHG:1288035797903081503>"),
     Choice(name='VIK', value="<:VIK:1288035879281098772>"),
 TH, RGE, VIT, KC, SK
 
-    Choice(name='GEN', value="<:GEN:1162308602250399744>"),
-    Choice(name='LNG', value="<:LNG:1162308607409397770>"),
-    Choice(name='T1', value="<:T1:1162308614413877308>"),
-    Choice(name='BLG', value="<:BLG:1162308619203784784>"),
-    Choice(name='DK', value="<:DK:1162308751433404516>"),
-    Choice(name='BDS', value="<:BDS:1163070288406265966>"),
-    Choice(name='GAM', value="<:GAM:1163070290205614170>"),
-    Choice(name='TL', value="<:TL:1162308616657829958>"),
-    Choice(name='PSG', value="<:PSG:1233524358543315005>"),
-    Choice(name='TES', value="<:TES:1233524370429972612>"),
-    Choice(name='WBG', value="<:WBG:1162308617979048008>"),
-    Choice(name='FLY', value="<:FLY:1233524318856675349>"),
-    Choice(name='RGEX', value="<:RGEX:1194294393692237946>"),
-    Choice(name='TH', value="<:TH:1194294636919926794>"),
-    Choice(name='AL', value="<:AL:1428076596404813864>"),
-    Choice(name='VIVO', value="<:VIVO:1428076638901375098>"),
-    Choice(name='CFO', value="<:CFO:1428076686158594261>"),
-    Choice(name='TSW', value="<:TSW:1428076147417153651>"),
-    Choice(name='100T', value="<:100T:1288035748121022484>"),
-    Choice(name='HLE', value="<:HAN:1288035881638428682>"),
-    Choice(name='KT', value="<:KT:1162308604787957781>"),
-
 """
 
-
-
-
-def getChoiceByTeamname(teamname):
-    for team in teamchoices:
-        if team.name == teamname:
-            return team
-    return None
 
 def getPointsByUserId(userid):
     points = es.sql_select(f"""SELECT
@@ -143,17 +204,17 @@ def getPointsByUserId(userid):
     except:
         return 0
 
-predictions_channel_id = 1162712749407731792 # 651364619402739713#
-leaderboard_message_id = 1194293497361072199
-leaderboard_channel_id = 1162712965087244298
-mod_channel_id = 1165243291973976125
+predictions_channel_id = 1401250036003897477 # 651364619402739713#
+leaderboard_message_id = 1413892124197519442
+leaderboard_channel_id = 1401249582507233290
+mod_channel_id = 1374450783852167282
 
 class prediction(commands.GroupCog):
     def __init__(self, client):
         self.client = client
         self.lock_prediction_timer.start()
 
-    @commands.has_any_role("Admins", "Staff", "Developer", "Mods")
+    @commands.has_any_role("Admin", "Staff", "Developer", "Moderator", "Bot Rat")
     @commands.command(name="updateleaderboard")
     async def updateleaderboard(self, ctx):
         await self.update_leaderboard()
@@ -234,7 +295,7 @@ class prediction(commands.GroupCog):
 
         return em
 
-    @commands.has_any_role("Admins", "Staff", "Developer", "Mods")
+    @commands.has_any_role("Admin", "Staff", "Developer", "Moderator", "Bot Rat")
     @app_commands.command(name="result", description="Put result into a Prediction")
     @app_commands.describe(matchid="The matchid is the last line / footer of the prediction")
     async def result(self, interaction: discord.Interaction, matchid: int, team1score: int, team2score: int):
@@ -253,12 +314,12 @@ class prediction(commands.GroupCog):
 FROM matches
 WHERE matchid = {matchid}
 """)[0][0].decode("utf-8")
-        embed.add_field(name=f"Winner", value=f"{getChoiceByTeamname(winner).value} {winner}", inline=False)
+        embed.add_field(name=f"Winner", value=f"{es.getEmoji(winner)} {winner}", inline=False)
         await msg.edit(embed=embed)
         await interaction.response.send_message(f"Updated Prediction with matchid {matchid}", ephemeral=True)
         await self.update_leaderboard()
 
-    @commands.has_any_role("Admins", "Staff", "Developer", "Mods")
+    @commands.has_any_role("Admin", "Staff", "Developer", "Moderator", "Bot Rat")
     @app_commands.command(name="edittime", description="Edit time when prediction locks")
     @app_commands.describe(matchid="The matchid is the last line / footer of the prediction")
     async def edittime(self, interaction: discord.Interaction, matchid: int, newtime: str):
@@ -277,7 +338,7 @@ WHERE matchid = {matchid}
         await msg.edit(embed=embed)
         await interaction.response.send_message(f"Updated Prediction with matchid {matchid}", ephemeral=True)
 
-    @commands.has_any_role("Admins", "Staff", "Developer", "Mods")
+    @commands.has_any_role("Admin", "Staff", "Developer", "Moderator", "Bot Rat")
     @commands.command(name="lockprediction")
     async def lockprediction(self, ctx, matchid):
         await self.lock_prediction(matchid)
@@ -304,11 +365,11 @@ WHERE matchid = {matchid}
         for matchid in matchids:
             matchid = matchid[0]
             await self.lock_prediction(matchid)
-            channel = await self.client.fetch_channel(1469811392487096391) # bot spam channel id
+            channel = await self.client.fetch_channel(mod_channel_id) # mod channel id
             await channel.send("Prediction was succesfully locked!")
             await asyncio.sleep(1)
 
-    @commands.has_any_role("Admins", "Staff", "Developer", "Mods")
+    @commands.has_any_role("Admin", "Staff", "Developer", "Moderator", "Bot Rat")
     @commands.command(name="predictionleaderboard")
     async def predictionleaderboard(self, ctx):
         em = discord.Embed(colour=discord.Color.dark_red())
@@ -360,7 +421,7 @@ __**Prizes**__
         else:
             winnerteam = teams[1].decode("utf-8")
             winningscore = (score_team2, score_team1)
-        await update_user_prediction(self.client, interaction, matchid, [getChoiceByTeamname(teams[0].decode("utf-8")), getChoiceByTeamname(teams[1].decode("utf-8"))], winnerteam, winningscore, votes_message_id)
+        await update_user_prediction(self.client, interaction, matchid, [teams[0].decode("utf-8"), teams[1].decode("utf-8")], winnerteam, winningscore, votes_message_id)
 
 
     @select.autocomplete('matchid')
@@ -441,9 +502,29 @@ __**Prizes**__
             ]
 
 
-    @commands.has_any_role("Admins", "Staff", "Developer", "Mods")
-    @app_commands.choices(team1=teamchoices)
-    @app_commands.choices(team2=teamchoices)
+    async def create_helper(self, interaction, team1: Choice[str], team2: str, bestof: str, matchbegin_timestamp: str):
+        try:
+            test = int(matchbegin_timestamp)
+        except:
+            await interaction.response.send_message("Something is wrong with your timestamp!", ephemeral=True)
+            return
+
+        em = discord.Embed(colour=discord.Color.from_rgb(255, 255, 255), title=f"{team1} vs {team2}", description=f"Predictions close when the match begins at <t:{matchbegin_timestamp}>")
+        em.add_field(name=f"{es.getEmoji(team1)} Votes for {team1}", value="0")
+        em.add_field(name=f"{es.getEmoji(team2)} Votes for {team2}", value="0")
+        # Calculate the new matchid value separately
+        new_matchid = es.sql_select("SELECT COALESCE(MAX(matchid), 0) + 1 FROM matches")[0][0]
+        # Use the calculated new_matchid value in the INSERT statement
+        es.sql_exec(f"INSERT INTO matches (matchid, messageid, team1, team2, timestamp, team1name, team2name, bestof) VALUES ({new_matchid}, '0', 0, 0, '{matchbegin_timestamp}', '{team1}', '{team2}', {int(bestof.value)});")
+        matchid = es.sql_select(f"SELECT MAX(matchid) FROM matches")[0][0]
+        view = PredictionDropdownViewBestofOne(self.client, [team1, team2], matchid, int(bestof.value))
+        em.set_footer(text=f"MatchID: {str(new_matchid)}")
+        msg = await interaction.channel.send(embed=em, view=view)
+        es.sql_exec(f"UPDATE matches SET messageid='{msg.id}' WHERE matchid = {new_matchid}")
+        await interaction.response.send_message("Successfully created prediction", ephemeral=True)
+
+
+    @commands.has_any_role("Admin", "Staff", "Developer", "Moderator", "Bot Rat")
     @app_commands.choices(bestof=[
         Choice(name="Best of 1", value="1"),
         Choice(name="Best of 3", value="2"),
@@ -451,25 +532,11 @@ __**Prizes**__
     ])
     @app_commands.command(name="create", description="Create a prediction")
     @app_commands.describe(matchbegin_timestamp="Use `/timestamp` to get a timestamp for the date and time or a website")
-    async def create(self, interaction, team1: Choice[str], team2: Choice[str], bestof: Choice[str], matchbegin_timestamp: str):
-        try:
-            test = int(matchbegin_timestamp)
-        except:
-            await interaction.response.send_message("Something is wrong with your timestamp!", ephemeral=True)
-            return
-        em = discord.Embed(colour=discord.Color.from_rgb(255, 255, 255), title=f"{team1.name} vs {team2.name}", description=f"Predictions close when the match begins at <t:{matchbegin_timestamp}>")
-        em.add_field(name=f"{team1.value} Votes for {team1.name}", value="0")
-        em.add_field(name=f"{team2.value} Votes for {team2.name}", value="0")
-        # Calculate the new matchid value separately
-        new_matchid = es.sql_select("SELECT COALESCE(MAX(matchid), 0) + 1 FROM matches")[0][0]
-        # Use the calculated new_matchid value in the INSERT statement
-        es.sql_exec(f"INSERT INTO matches (matchid, messageid, team1, team2, timestamp, team1name, team2name, bestof) VALUES ({new_matchid}, '0', 0, 0, '{matchbegin_timestamp}', '{team1.name}', '{team2.name}', {int(bestof.value)});")
-        matchid = es.sql_select(f"SELECT MAX(matchid) FROM matches")[0][0]
-        view = PredictionDropdownViewBestofOne(self.client, [team1, team2], matchid, int(bestof.value))
-        em.set_footer(text=f"MatchID: {str(new_matchid)}")
-        msg = await interaction.channel.send(embed=em, view=view)
-        es.sql_exec(f"UPDATE matches SET messageid='{msg.id}' WHERE matchid = {new_matchid}")
-        await interaction.response.send_message("Successfully created prediction", ephemeral=True)
+    async def create(self, interaction, team1: str, team2: str, bestof: Choice[str], matchbegin_timestamp: str):
+        await self.create_helper(interaction, team1, team2, bestof, matchbegin_timestamp)
+
+
+
 """
     @create.autocomplete('team1')
     async def team1_autocomplete(
@@ -639,8 +706,8 @@ class PredictionSelectBestofOne(discord.ui.Select):
         self.matchid = matchid
         self.bestof = bestof
         options = [
-            discord.SelectOption(label=teams[0].name, emoji=teams[0].value, description=f"Pick {teams[0].name} as winner"),
-            discord.SelectOption(label=teams[1].name, emoji=teams[1].value, description=f"Pick {teams[1].name} as winner"),
+            discord.SelectOption(label=teams[0], description=f"Pick {teams[0]} as winner"),
+            discord.SelectOption(label=teams[1], description=f"Pick {teams[1]} as winner"),
         ]
         super().__init__(placeholder='Pick a winner', min_values=1, max_values=1,
                          options=options, custom_id=f'predictionselectbestofone')
@@ -656,7 +723,7 @@ async def update_user_prediction(client, interaction, matchid, teams, winnerteam
     oldPrediction = es.sql_select(
         f"SELECT * FROM predictions WHERE userid = {interaction.user.id} AND matchid = {matchid}")
 
-    if winnerteam == teams[0].name:
+    if winnerteam == teams[0]:
         team1score = winningscore[0]
         team2score = winningscore[1]
     else:
@@ -670,9 +737,9 @@ async def update_user_prediction(client, interaction, matchid, teams, winnerteam
     if oldPrediction:
         oldPrediction = oldPrediction[0]
         #print(f"{int(winningscore[0])} == {int(oldPrediction[2])} and {winnerteam} == {teams[0]} and {winningscore[1]} == {oldPrediction[3]}")
-        if int(team1score) == int(oldPrediction[2]) and winnerteam == teams[0].name and int(team2score) == int(oldPrediction[3]) or int(team1score) == int(oldPrediction[2]) and winnerteam == teams[1].name and int(team2score) == int(oldPrediction[3]):
+        if int(team1score) == int(oldPrediction[2]) and winnerteam == teams[0] and int(team2score) == int(oldPrediction[3]) or int(team1score) == int(oldPrediction[2]) and winnerteam == teams[1] and int(team2score) == int(oldPrediction[3]):
             await interaction.followup.send(
-                f"You've already choosen {teams[0].name} vs {teams[1].name} | {team1score} - {team2score}\n**Try to click Show my Prediction!**", ephemeral=True)
+                f"You've already choosen {teams[0]} vs {teams[1]} | {team1score} - {team2score}\n**Try to click Show my Prediction!**", ephemeral=True)
             return
 
     if not oldPrediction:
@@ -681,7 +748,7 @@ async def update_user_prediction(client, interaction, matchid, teams, winnerteam
     else:
         es.sql_exec(
             f"UPDATE predictions SET team1={team1score}, team2={team2score} WHERE userid = '{interaction.user.id}' AND matchid = {matchid}")
-    await interaction.followup.send(f"You predicted **{teams[0].name} vs {teams[1].name} | {team1score} - {team2score}**", ephemeral=True)
+    await interaction.followup.send(f"You predicted **{teams[0]} vs {teams[1]} | {team1score} - {team2score}**", ephemeral=True)
     await update_votes(client, matchid, votes_message_id)
 
 # limit update votes because of rate limiting
